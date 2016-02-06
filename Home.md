@@ -1,0 +1,3 @@
+**Welcome to the Polar-Tool wiki!**
+
+This is a work in progress to build a tool that can display and optimize sail boat polar files.  Many of the available files have many issues including incomplete data, including either missing data points or limited angle/speed coverage.  The goal here is to load a polar file and then have tools that will let us look at the data in several forms, fill in missing points, or extend the model based on curve fitting.
